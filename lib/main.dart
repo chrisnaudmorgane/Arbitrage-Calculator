@@ -1,9 +1,15 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:icon_decoration/icon_decoration.dart';
 
 void main() {
   runApp(const MyApp());
 }
+
+Color couleur1 = Colors.red;
+Color couleur2 = Colors.white;
+double t = 0.5;
+Color fusion = Color.lerp(couleur1, couleur2, t)!;
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -12,19 +18,57 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        body: Container(
-          decoration: const BoxDecoration(
-            gradient: LinearGradient(
-              colors: [Colors.red, Colors.purple],
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
+        appBar: AppBar(
+          title: const Center(
+            child: Text(
+              "Arbitrage/Surebet",
+              style: TextStyle(
+                fontSize: 25,
+                color: Colors.red,
+              ),
             ),
           ),
-          child: const Center(
-            child: Text(
-              "Chrisnaud",
-              style: TextStyle(color: Colors.white, fontSize: 24),
-            ),
+          backgroundColor: fusion,
+        ),
+        body: Padding(
+          padding: const EdgeInsets.all(16.0),
+          child: Column(
+            children: [
+              Row(
+                children: [
+                  const Text(
+                    "Two Way\n",
+                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                  ),
+                  const Spacer(),
+                  IconButton(
+                    onPressed: () => print('Icon pressed!'),
+                    icon: DecoratedIcon(
+                      icon: Icon(
+                        Icons.add,
+                        color: Colors.blue,
+                        size: 30,
+                        shadows: [
+                          Shadow(
+                            color: fusion,
+                            blurRadius: 3,
+                            offset: const Offset(0, 2),
+                          ),
+                        ],
+                      ),
+                      decoration: const IconDecoration(border: IconBorder(color: Colors.red)),
+                    ),
+                  ),
+                ],
+              ),
+              const Divider(),
+              const Text(
+                  "Profit:",
+                style: TextStyle(
+                  fontSize: 25,
+                ),
+              )
+            ],
           ),
         ),
       ),
