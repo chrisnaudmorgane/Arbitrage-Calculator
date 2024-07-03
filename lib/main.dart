@@ -66,11 +66,32 @@ class MyApp extends StatelessWidget {
               Text("Profit: ", style: GoogleFonts.lobster(textStyle: const TextStyle(fontSize: 25))),
               const Text("Win: ", style: TextStyle(fontSize: 18)),
               const Divider(),
+              const Padding(padding: EdgeInsets.all(10)),
               Row(
                 children: [
                   Text("Stake Amount",style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 25))),
                   const Spacer(),
-                  Container(height: 200, width: 100, color: fusion)])],
+                  Container(
+                    height: 50,
+                    width: 160,
+                    color: Colors.white,
+                    child: TextField(
+                      textAlign: TextAlign.center,
+                      decoration:
+                      const InputDecoration(
+                        contentPadding:
+                        EdgeInsets.all(10),
+                        border: OutlineInputBorder()
+                      ),
+                      cursorColor: fusion,
+                      maxLines: 1
+                    ),
+                  )
+                ]
+              ),
+              const Padding(padding: EdgeInsets.all(10)),
+              const Divider(),
+            ],
           ),
         ),
       ),
