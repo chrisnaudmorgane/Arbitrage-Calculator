@@ -1,6 +1,4 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:icon_decoration/icon_decoration.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 void main() {
@@ -44,20 +42,10 @@ class MyApp extends StatelessWidget {
                   const Spacer(),
                   IconButton(
                     onPressed: () => print('Icon pressed!'),
-                    icon: DecoratedIcon(
-                      icon: Icon(
-                        Icons.add,
-                        color: Colors.blue,
-                        size: 30,
-                        shadows: [
-                          Shadow(
-                            color: fusion,
-                            blurRadius: 3,
-                            offset: const Offset(0, 2),
-                          ),
-                        ],
-                      ),
-                      decoration: const IconDecoration(border: IconBorder(color: Colors.red)),
+                    icon: const Icon(
+                      Icons.add,
+                      color: Colors.blue,
+                      size: 30,
                     ),
                   ),
                 ],
@@ -68,28 +56,79 @@ class MyApp extends StatelessWidget {
               const Divider(),
               const Padding(padding: EdgeInsets.all(10)),
               Row(
-                children: [
-                  Text("Stake Amount",style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 25))),
-                  const Spacer(),
-                  Container(
-                    height: 50,
-                    width: 160,
-                    color: Colors.white,
-                    child: TextField(
-                      textAlign: TextAlign.center,
-                      decoration:
-                      const InputDecoration(
-                        contentPadding:
-                        EdgeInsets.all(10),
-                        border: OutlineInputBorder()
+                  children: [
+                    Text("Stake Amount",style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 25))),
+                    const Spacer(),
+                    Container(
+                      height: 50,
+                      width: 160,
+                      color: Colors.white,
+                      child: TextField(
+                          textAlign: TextAlign.center,
+                          decoration:
+                          const InputDecoration(
+                              contentPadding:
+                              EdgeInsets.all(10),
+                              border: OutlineInputBorder()
+                          ),
+                          cursorColor: fusion,
+                          maxLines: 1
                       ),
-                      cursorColor: fusion,
-                      maxLines: 1
-                    ),
-                  )
-                ]
+                    )
+                  ]
               ),
               const Padding(padding: EdgeInsets.all(10)),
+              const Divider(),
+              Row(
+                  children: [
+                    const Spacer(),
+                    Container(
+                      height: 50,
+                      width:  100,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(4.5),
+                        color: Colors.white,
+                      ),
+                      child: Center(
+                        child: Text(
+                            "Decimal",
+                            style: GoogleFonts.acme(textStyle: TextStyle(fontSize: 15, color: Colors.red)),
+                            textAlign: TextAlign.center),
+                      ),
+                    ),
+                    const Padding(padding: EdgeInsets.all(15)),
+                    Container(
+                      height: 50,
+                      width:  100,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(4.5),
+                        color: Colors.white,
+                      ),
+                      child: Center(
+                        child: Text(
+                            "American",
+                            style: GoogleFonts.acme(textStyle: TextStyle(fontSize: 15, color: Colors.red)),
+                            textAlign: TextAlign.center),
+                      ),
+                    ),
+                    const Padding(padding: EdgeInsets.all(15)),
+                    Container(
+                      height: 50,
+                      width:  100,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(4.5),
+                        color: Colors.white,
+                      ),
+                      child: Center(
+                        child: Text(
+                          "Fractional",
+                          style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 15, color: Colors.red)),
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
+                    )
+                  ]
+              ),
               const Divider(),
             ],
           ),
