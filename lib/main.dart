@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:icon_decoration/icon_decoration.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 void main() {
   runApp(const MyApp());
@@ -62,13 +63,14 @@ class MyApp extends StatelessWidget {
                 ],
               ),
               const Divider(),
-              const Text(
-                  "Profit:",
-                style: TextStyle(
-                  fontSize: 25,
-                ),
-              )
-            ],
+              Text("Profit: ", style: GoogleFonts.lobster(textStyle: const TextStyle(fontSize: 25))),
+              const Text("Win: ", style: TextStyle(fontSize: 18)),
+              const Divider(),
+              Row(
+                children: [
+                  Text("Stake Amount",style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 25))),
+                  const Spacer(),
+                  Container(height: 200, width: 100, color: fusion)])],
           ),
         ),
       ),
