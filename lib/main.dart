@@ -54,82 +54,147 @@ class MyApp extends StatelessWidget {
               Text("Profit: ", style: GoogleFonts.lobster(textStyle: const TextStyle(fontSize: 25))),
               const Text("Win: ", style: TextStyle(fontSize: 18)),
               const Divider(),
-              const Padding(padding: EdgeInsets.all(10)),
               Row(
-                  children: [
-                    Text("Stake Amount",style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 25))),
-                    const Spacer(),
-                    Container(
-                      height: 50,
-                      width: 160,
-                      color: Colors.white,
-                      child: TextField(
-                          textAlign: TextAlign.center,
-                          decoration:
-                          const InputDecoration(
-                              contentPadding:
-                              EdgeInsets.all(10),
-                              border: OutlineInputBorder()
-                          ),
-                          cursorColor: fusion,
-                          maxLines: 1
+                children: [
+                  Text("Stake Amount", style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 25))),
+                  const Spacer(),
+                  Container(
+                    height: 50,
+                    width: 160,
+                    color: Colors.white,
+                    child: TextField(
+                      textAlign: TextAlign.center,
+                      decoration: const InputDecoration(
+                        contentPadding: EdgeInsets.all(10),
+                        border: OutlineInputBorder(),
                       ),
-                    )
-                  ]
+                      cursorColor: fusion,
+                      maxLines: 1,
+                    ),
+                  ),
+                ],
               ),
-              const Padding(padding: EdgeInsets.all(10)),
               const Divider(),
               Row(
-                  children: [
-                    const Spacer(),
-                    Container(
+                children: [
+                  Expanded(child: Center(
+                    child: Container(
                       height: 50,
-                      width:  100,
+                      width: 100,
                       decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(4.5),
+                        borderRadius: BorderRadius.circular(8),
                         color: Colors.white,
+                        border: Border.all(
+                          color: Colors.grey,
+                          width: 2,
+                        ),
                       ),
                       child: Center(
                         child: Text(
-                            "Decimal",
-                            style: GoogleFonts.acme(textStyle: TextStyle(fontSize: 15, color: Colors.red)),
-                            textAlign: TextAlign.center),
-                      ),
-                    ),
-                    const Padding(padding: EdgeInsets.all(15)),
-                    Container(
-                      height: 50,
-                      width:  100,
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(4.5),
-                        color: Colors.white,
-                      ),
-                      child: Center(
-                        child: Text(
-                            "American",
-                            style: GoogleFonts.acme(textStyle: TextStyle(fontSize: 15, color: Colors.red)),
-                            textAlign: TextAlign.center),
-                      ),
-                    ),
-                    const Padding(padding: EdgeInsets.all(15)),
-                    Container(
-                      height: 50,
-                      width:  100,
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(4.5),
-                        color: Colors.white,
-                      ),
-                      child: Center(
-                        child: Text(
-                          "Fractional",
+                          "Decimal",
                           style: GoogleFonts.acme(textStyle: const TextStyle(fontSize: 15, color: Colors.red)),
                           textAlign: TextAlign.center,
                         ),
                       ),
-                    )
-                  ]
+                    ),
+                  ),
+                  ),
+                ],
               ),
               const Divider(),
+              Row(
+                children: [
+                  const Padding(padding: EdgeInsets.all(10)),
+                  Text(
+                    "Odd 1: ",
+                    style: GoogleFonts.poppins(textStyle: const TextStyle(fontSize: 12)),
+                  ),
+                  const Spacer(),
+                  const SizedBox(
+                    height: 50,
+                    width: 100,
+                    child: TextField(
+                      textAlign: TextAlign.center,
+                      decoration: InputDecoration(
+                        contentPadding: EdgeInsets.all(10),
+                        border: OutlineInputBorder(),
+                      ),
+                    ),
+                  ),
+                  const Spacer(),
+                  Text(
+                    "Amount: ",
+                    style: GoogleFonts.poppins(textStyle: const TextStyle(fontSize: 12)),
+                  ),
+                  const Spacer(),
+                  const SizedBox(
+                    height: 50,
+                    width: 100,
+                    child: TextField(
+                      textAlign: TextAlign.center,
+                      decoration: InputDecoration(
+                        contentPadding: EdgeInsets.all(10),
+                        border: OutlineInputBorder(),
+                      ),
+                    ),
+                  ),
+                  IconButton(
+                    onPressed: () => print("click"),
+                    icon: const Icon(
+                      Icons.delete,
+                      size: 30,
+                      color: Colors.red,
+                    ),
+                  ),
+                ],
+              ),
+              const Divider(),
+              Row(
+                children: [
+                  const Padding(padding: EdgeInsets.all(10)),
+                  Text(
+                    "Odd 2: ",
+                    style: GoogleFonts.poppins(textStyle: const TextStyle(fontSize: 12)),
+                  ),
+                  const Spacer(),
+                  const SizedBox(
+                    height: 50,
+                    width: 100,
+                    child: TextField(
+                      textAlign: TextAlign.center,
+                      decoration: InputDecoration(
+                        contentPadding: EdgeInsets.all(10),
+                        border: OutlineInputBorder(),
+                      ),
+                    ),
+                  ),
+                  const Spacer(),
+                  Text(
+                    "Amount: ",
+                    style: GoogleFonts.poppins(textStyle: const TextStyle(fontSize: 12)),
+                  ),
+                  const Spacer(),
+                  const SizedBox(
+                    height: 50,
+                    width: 100,
+                    child: TextField(
+                      textAlign: TextAlign.center,
+                      decoration: InputDecoration(
+                        contentPadding: EdgeInsets.all(10),
+                        border: OutlineInputBorder(),
+                      ),
+                    ),
+                  ),
+                  IconButton(
+                    onPressed: () => print("click"),
+                    icon: const Icon(
+                      Icons.delete,
+                      size: 30,
+                      color: Colors.red,
+                    ),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
