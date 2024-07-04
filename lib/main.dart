@@ -85,6 +85,7 @@ class _MyAppState extends State<MyApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
           title: const Center(
@@ -104,6 +105,7 @@ class _MyAppState extends State<MyApp> {
             children: [
               const Padding(padding: EdgeInsets.only(top: 25)),
               Text(profit, style: GoogleFonts.lobster(textStyle: TextStyle(fontSize: 25, color: profitColor))),
+              Padding(padding: EdgeInsets.only(top: 12)),
               Text(win, style: TextStyle(fontSize: 18, color: winColor)),
               const Divider(),
               Row(
